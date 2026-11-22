@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I'M Not In This World To Live Up To Your Expectations And You'Re Not In This World To Live Up To Mine." — *Bruce Lee*
+> "There's no one with intelligence in this town except that man over there playing with the children, the one riding the stick horse. He has keen, fiery insight and vast dignity like the night sky, but he conceals it in the madness of child's play." — *Rumi*
 <!-- QUOTE_END -->
