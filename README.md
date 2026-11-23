@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "There's no one with intelligence in this town except that man over there playing with the children, the one riding the stick horse. He has keen, fiery insight and vast dignity like the night sky, but he conceals it in the madness of child's play." — *Rumi*
+> "Life Loves To Be Taken By The Lapel And Told: "I'M With You Kid. Let'S Go."" — *Maya Angelou*
 <!-- QUOTE_END -->
