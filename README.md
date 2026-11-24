@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Life Loves To Be Taken By The Lapel And Told: "I'M With You Kid. Let'S Go."" — *Maya Angelou*
+> "Life Doesn'T Run Away From Nobody. Life Runs At People." — *Joe Frazier*
 <!-- QUOTE_END -->
