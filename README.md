@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The Only True Wisdom Is In Knowing You Know Nothing." — *Socrates*
+> "I hated every minute of training, but I said, “Don't quit. Suffer now and live the rest of your life as a champion.”" — *Muhammad Ali*
 <!-- QUOTE_END -->
