@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Boys, You Must Strive To Find Your Own Voice, Because The Longer You Wait To Begin The Less Likely You Are To Find It At All." — *Robin Williams*
+> "Words Are Only Painted Fire; A Look Is The Fire Itself." — *Mark Twain*
 <!-- QUOTE_END -->
