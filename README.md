@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Words Are Only Painted Fire; A Look Is The Fire Itself." — *Mark Twain*
+> "At Home I Am A Nice Guy: But I Don'T Want The World To Know. Humble People, I'Ve Found, Don'T Get Very Far." — *Muhammad Ali*
 <!-- QUOTE_END -->
