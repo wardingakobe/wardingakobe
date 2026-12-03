@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "At Home I Am A Nice Guy: But I Don'T Want The World To Know. Humble People, I'Ve Found, Don'T Get Very Far." — *Muhammad Ali*
+> "I Am The Literary Equivalent Of A Big Mac And Fries." — *Stephen King*
 <!-- QUOTE_END -->
