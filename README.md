@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Let the beauty of what you love be what you do." — *Rumi*
+> "Do not be like those on whom advice has no effect and who require punishment to correct themselves." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
