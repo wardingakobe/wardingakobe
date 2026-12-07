@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Listen with ears of tolerance! See through the eyes of compassion! Speak with the language of love." — *Rumi*
+> "If A Man Could Have Half Of His Wishes, He Would Double His Troubles." — *Benjamin Franklin*
 <!-- QUOTE_END -->
