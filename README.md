@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Now I had won the gold medal. But it didn't mean anything, because I didn't have the right color skin." — *Muhammad Ali*
+> "Knowledge is of two kinds: that which is absorbed and that which is heard. And that which is heard does not profit if it is not absorbed." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
