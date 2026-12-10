@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Knowledge is of two kinds: that which is absorbed and that which is heard. And that which is heard does not profit if it is not absorbed." — *Ali ibn Abi Talib (R.A)*
+> "Of all the follies the greatest is to love the world." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
