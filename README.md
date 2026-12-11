@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Of all the follies the greatest is to love the world." — *Ali ibn Abi Talib (R.A)*
+> "What you're thinking is what you're becoming." — *Muhammad Ali*
 <!-- QUOTE_END -->
