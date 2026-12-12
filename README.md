@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "What you're thinking is what you're becoming." — *Muhammad Ali*
+> "You are not just the drop in the ocean. You are the mighty ocean in the drop." — *Rumi*
 <!-- QUOTE_END -->
