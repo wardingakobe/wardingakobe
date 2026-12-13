@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "You are not just the drop in the ocean. You are the mighty ocean in the drop." — *Rumi*
+> "When proven wrong, the wise man will correct himself and the ignorant will keep arguing." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
