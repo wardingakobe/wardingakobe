@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "When wisdom reaches the acme of perfection, it will suppress the vicious instincts and injurious desires." — *Ali ibn Abi Talib (R.A)*
+> "There Is Always Some Madness In Love. But There Is Also Always Some Reason In Madness." — *Friedrich Nietzsche*
 <!-- QUOTE_END -->
