@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "There Is Always Some Madness In Love. But There Is Also Always Some Reason In Madness." — *Friedrich Nietzsche*
+> "There Are Several Good Protections Against Temptation, But The Surest Is Cowardice." — *Mark Twain*
 <!-- QUOTE_END -->
