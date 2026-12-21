@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I Wish People Would Love Everybody Else The Way They Love Me. It Would Be A Better World." — *Muhammad Ali*
+> "One lesson that every nation can learn from China is to focus more on creating village-level enterprises, quality health services and educational facilities." — *Abdul Kalam*
 <!-- QUOTE_END -->
