@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "One lesson that every nation can learn from China is to focus more on creating village-level enterprises, quality health services and educational facilities." — *Abdul Kalam*
+> "Renouncing the worldly pleasures is a comfort for both the human heart and body." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
