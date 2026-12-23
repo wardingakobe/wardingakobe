@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Renouncing the worldly pleasures is a comfort for both the human heart and body." — *Umar ibn Al-Khattāb (R.A)*
+> "Friendship is the hardest thing in the world to explain. It's not something you learn in school. But if you haven't learned the meaning of friendship, you really haven't learned anything." — *Muhammad Ali*
 <!-- QUOTE_END -->
