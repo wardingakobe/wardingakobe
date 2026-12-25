@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Wear gratitude like a cloak and it will feed every corner of your life." — *Rumi*
+> "Being Ignorant Is Not So Much A Shame, As Being Unwilling To Learn." — *Benjamin Franklin*
 <!-- QUOTE_END -->
