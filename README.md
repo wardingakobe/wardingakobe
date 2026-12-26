@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Being Ignorant Is Not So Much A Shame, As Being Unwilling To Learn." — *Benjamin Franklin*
+> "We Can Complain Because Rose Bushes Have Thorns, Or Rejoice Because Thorn Bushes Have Roses." — *Abraham Lincoln*
 <!-- QUOTE_END -->
