@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "We Can Complain Because Rose Bushes Have Thorns, Or Rejoice Because Thorn Bushes Have Roses." — *Abraham Lincoln*
+> "You Cannot Perform In A Manner Inconsistent With The Way You See Yourself." — *Zig Ziglar*
 <!-- QUOTE_END -->
