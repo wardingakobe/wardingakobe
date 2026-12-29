@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Wherever You Go, Go With All Your Heart." — *Confucius*
+> "Wherever you stand, be the soul of that place." — *Rumi*
 <!-- QUOTE_END -->
