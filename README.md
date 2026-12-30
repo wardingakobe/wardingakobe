@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Wherever you stand, be the soul of that place." — *Rumi*
+> "In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield." — *Warren Buffett*
 <!-- QUOTE_END -->
