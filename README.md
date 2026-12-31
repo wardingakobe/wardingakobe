@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield." — *Warren Buffett*
+> "The vision of the eye is limited; the vision of the heart transcends all barriers of time and space." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
