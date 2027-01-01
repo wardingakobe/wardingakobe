@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The vision of the eye is limited; the vision of the heart transcends all barriers of time and space." — *Ali ibn Abi Talib (R.A)*
+> "Open your Eyes, for this World is only a Dream." — *Rumi*
 <!-- QUOTE_END -->
