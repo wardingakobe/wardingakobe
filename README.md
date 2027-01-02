@@ -13,5 +13,5 @@ echo "Building, breaking, and securing networks & systems."
 - **Fun Fact:** "There is no place like `127.0.0.1`."
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Open your Eyes, for this World is only a Dream." — *Rumi*
+> "A friend cannot be considered a friend until he is tested in three occasions: in timeof need, behind your back, and after your death." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
